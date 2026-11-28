@@ -1,123 +1,96 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=180&section=header&text=jwjooth&fontSize=56&fontColor=58a6ff&animation=fadeIn&fontAlignY=48&desc=kernel%20architect%20%7C%20dotfiles%20junkie%20%7C%20arch%20btw&descSize=13&descAlignY=76&descColor=8b949e&fontFamily=monospace" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColor_list=10,20,30&height=160&section=header&text=jwjooth&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=50&desc=kernel%20architect%20%7C%20tmux%20survivor%20%7C%20arch%20btw&descSize=13&descAlignY=78&descColor=8b949e&fontFamily=monospace" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=620&lines=%24+uname+-r+%3E+6.12.8-zen1-1-zen+%28custom+patched%29;%24+nvim+--version+%3E+NVIM+v0.11.0-dev;%24+git+reflog+%3E+4096+uncommitted+stash+entries;%24+uptime+%3E+42+days%2C+load+avg%3A+1.33%2C+1.20%2C+1.15;i+use+arch+btw.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=640&lines=%24+exec+--mode%3Dcyber-hermit;%24+sysctl+-w+kernel.sched_latency_ns%3D1200000;%24+git+commit+-m+%22fix%3A+reality+segfault%22;%24+nvim+init.lua+%23+the+eternal+refactor;i+run+arch+btw.)](https://git.io/typing-svg)
 
 <br/>
 
-![Views](https://komarev.com/ghpvc/?username=jwjooth&style=flat-square&color=58a6ff&labelColor=0d1117&label=PROFILE+VIEWS)
-&nbsp;
-![Arch](https://img.shields.io/badge/ARCH-BTW-1793D1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d1117)
-&nbsp;
-![Neovim](https://img.shields.io/badge/NEOVIM-NIGHTLY-57A143?style=flat-square&logo=neovim&logoColor=white&labelColor=0d1117)
-&nbsp;
-![Suckless](https://img.shields.io/badge/WM-DWM_PATCHED-8b949e?style=flat-square&logo=dwm&logoColor=white&labelColor=0d1117)
-&nbsp;
-![Uptime](https://img.shields.io/badge/UPTIME-9999h_tmux-58a6ff?style=flat-square&labelColor=0d1117)
+<table>
+  <tr>
+    <td align="center"><img src="https://komarev.com/ghpvc/?username=jwjooth&style=flat-square&color=58a6ff&labelColor=0d1117&label=VIEWS" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/ARCH-BTW-1793D1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d1117" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/NEOVIM-NIGHTLY-57A143?style=flat-square&logo=neovim&logoColor=white&labelColor=0d1117" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/WM-DWM-8b949e?style=flat-square&logo=dwm&logoColor=white&labelColor=0d1117" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/UPTIME-42d_1337h-58a6ff?style=flat-square&labelColor=0d1117" /></td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-### `$ whoami && cat /proc/jwjooth/status`
+### ⚡ `$ top -b -n 1 | head -n 5`
+
+> **Active Processes & System Health**
+
+| PID | USER | PR | NI | VIRT | RES | SHR | S | %CPU | %MEM | COMMAND |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| `001` | root | 20 | 0 | 12.4g | **4.2g** | 512m | S | 0.0 | 26.8 | `systemd --switched-root` |
+| `1337`| jwjooth | 20 | 0 | 48.2g | **12.8g**| 2.1g | R | 98.4 | 82.1 | `nvim init.lua (lua runtime furnace)` |
+| `2048`| jwjooth | 20 | 0 | 8.1g | **1.2g** | 320m | S | 1.2 | 7.6 | `tmux: server [session: fsociety]` |
+| `4096`| jwjooth | 20 | 0 | 4.2g | **890m** | 180m | S | 0.5 | 5.2 | `zsh + starship + zoxide` |
+
+---
+
+### 📂 `$ tree ~/.config/ -L 2`
+
+<details>
+<summary><b>Click to inspect dotfiles hierarchy & weaponized configs</b></summary>
 
 ```bash
-$ cat ~/.profile.d/identity.sh
-
-alias name="jwjooth"
-class="Terminal Hermit / Kernel Tinkerer"
-terminal="st + tmux (240Hz frame sync)"
-hardware="ThinkPad T480 (TrackPoint only, battery at 42%)"
-keyboard="Custom Corne split (lubed Boba U4T, QMK firmware)"
-dotfiles="~/.dotfiles (1,420 commits, 0 GUI settings)"
-creed="If it takes more than 10MB of RAM, rewrite it in C."
+~/.config/
+├── nvim/                   # 4,800 lines of pure Lua wizardry
+│   ├── lua/
+│   │   ├── core/           # options, autocommands, keymaps
+│   │   ├── plugins/        # lazy.nvim spec sheet
+│   │   └── lsp/            # custom LSP attach hooks & diagnostics
+│   └── init.lua
+├── tmux/
+│   └── tmux.conf           # prefix C-a, resurrect, vim-pane navigation
+├── zsh/
+│   ├── .zshrc              # fast prompt, autosuggestions, syntax highlight
+│   └── aliases             # rm -rf safety nets & git shortcuts
+└── dwm/                    # suckless window manager source patchset
+    ├── config.h            # dynamic tiling, gaps, scratchpads
+    └── patch/              # autostart, pertag, swallow
 ```
+</details>
 
 ---
 
-### `$ neofetch --compact`
-
-```
-                  -`                    jwjooth@arch-matrix
-                 .o+`                   ─────────────────────
-                `ooo/                   OS: Arch Linux x86_64
-               `+oooo:                  Kernel: Linux 6.12-zen (custom sched_ext)
-              `+oooooo:                 Uptime: 42 days, 1337 terminal panes
-              -+oooooo+:                Shell: zsh 5.9 + starship + zoxide
-            `/:-:++oooo+:               WM: dwm (suckless, zero bloat patches)
-           `/++++/+++++++:              Editor: Neovim (Lua runtime: 4,800 loc)
-          `/++++++++++++++:             Terminal: st (patched with alpha & ligatures)
-         `/+++ooooooooo+++/             CPU: Intel i7-8550U (8) @ 4.000GHz
-        ./ooosssso++osssssso+`          RAM: 2108MiB / 15783MiB
-       .oossssso-````/ossssss+`         
-      -osssssso.      :ssssssso.        
-     :osssssss/        osssso+++.       
-    /ossssssss/        +ssssooo/-       
-  `/ossssso+/:-        -:/+osssso+-     
- `+sso+:-`                 `.-/+oso:    
-`++:.                           `-/+/  
-.`                                 `/
-```
-
----
-
-### `$ dmesg | grep -i lifestyle`
-
-```conf
-[    0.000000] lifestyled: sunlight sensor bypassed (retina protection active)
-[    1.337115] input: GUI applications disabled (electron memory leak averted)
-[    2.420069] mouse: hardware pointer ignored, vim motions mounted at /dev/input/hjkl
-[    5.000000] thermal: compilation load detected (rustc + node_modules blazing)
-[   42.042000] core: social battery exhausted, process put to permanent sleep
-```
-
----
-
-### `$ pstree -p jwjooth`
+### 🛠️ `$ lsp-workspace --stack`
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,rust,go,postgres,docker,git,linux,bash,neovim,vim,tmux&theme=dark&perline=8" />
 
-<br/><br/>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-strict_mode-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117)
-![Rust](https://img.shields.io/badge/Rust-zero_cost_abstractions-000000?style=flat-square&logo=rust&logoColor=white&labelColor=0d1117)
-![Go](https://img.shields.io/badge/Go-goroutine_fanatic-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=0d1117)
-![Neovim](https://img.shields.io/badge/Neovim-lua_powerhouse-57A143?style=flat-square&logo=neovim&logoColor=white&labelColor=0d1117)
-![Linux](https://img.shields.io/badge/Kernel-sysadmin_privileges-FCC624?style=flat-square&logo=linux&logoColor=black&labelColor=0d1117)
-
 </div>
 
-```bash
-$ cat ~/bin/tui-arsenal.sh
-
-nvim     # my extensible text furnace
-tmux     # multiplexing reality since 2018
-lazygit  # lightning fast staging & rebase orchestrator
-fzf      # fuzzy searching through infinite history
-btop     # watching CPU cores cycle at 100%
-yazi     # blazing fast asynchronous file manager
-```
+| Layer | Primary Toolchain | Description / Philosophy |
+|:---|:---|:---|
+| **Language** | TypeScript / Rust / Go | Strict types, zero-cost abstractions, goroutine concurrency |
+| **Frontend** | React / Next.js | Server components, SSR, sub-100ms hydration |
+| **Backend & DB** | Node.js / Python / Postgres | Event loop mastery, connection pooling, ACID compliance |
+| **Environment** | Arch Linux / DWM / St | Custom zen kernel patches, tiling window manager, zero GUI bloat |
 
 ---
 
-### `$ tail -n 5 /var/log/syslog`
+### 📡 `$ journalctl -u jwjooth.service -f`
 
-```
-[kernel] fsociety initialized: wake up, hacker.
-[systemd] dependency failed for: electron_browser_app (service masked).
-[oom-killer] invoked: sacrificed Chrome tab #42 to save Neovim.
-[cron] reminder: touch grass (status: deferred indefinitely).
-[git] status: 4,096 uncommitted thoughts in working tree.
+```log
+[03:14:02] [kernel]   fsociety subsystem online. welcome back, operator.
+[03:14:15] [oom]      low memory warning: browser process executed for safety override.
+[03:15:00] [git]     index updated: 4,096 uncommitted thoughts cached in reflog.
+[04:20:00] [cron]    daily reminder: "touch grass" daemon rejected by user policy.
+[05:00:00] [matrix]  connection established with localhost:240hz.
 ```
 
 ---
 
 <div align="center">
 
-### `$ ./github-stats.sh --format=cyberpunk`
+### 📊 `$ ./github-telemetry.sh --all`
 
 <br/>
 
@@ -131,7 +104,7 @@ yazi     # blazing fast asynchronous file manager
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/58a6ff/jwjooth" alt="jwjooth's github contribution chart" />
+<img src="https://ghchart.rshah.org/58a6ff/jwjooth" alt="jwjooth github contribution chart" />
 
 </div>
 
@@ -139,17 +112,15 @@ yazi     # blazing fast asynchronous file manager
 
 <div align="center">
 
-### `$ ssh jwjooth@localhost -- ~/.values.ts`
+### `$ cat ~/.values.ts`
 
 ```ts
-// ~/.values.ts — compiled daily, zero external dependencies
+// Compiled daily with zero external dependencies
 export const creed = {
   rejoice: "always",
   pray: "continually",
   giveThanks: "in all circumstances", // 1 Thess 5:16-18
 } as const;
-
-// $ nvim ~/.values.ts && :wq!
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:0d1117&height=70&section=footer&text=sunlight_is_a_compiler_error.&fontSize=13&fontColor=8b949e&animation=fadeIn&fontAlignY=55&fontFamily=monospace"/>
